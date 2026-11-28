@@ -1347,7 +1347,7 @@ const StockIn = () => {
                                         value={billDetails.invoiceNo}
                                         onChange={handleBillChange}
                                         placeholder="Invoice No"
-                                        disabled={isEdit}
+                            
                                     />
                                 </Form.Group>
                             </Col>
