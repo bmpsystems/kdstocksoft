@@ -1359,7 +1359,7 @@ const StockIn = () => {
                                         name="invoiceDate"
                                         value={billDetails.invoiceDate}
                                         onChange={handleBillChange}
-                                        disabled={isEdit}
+                            
                                     />
                                 </Form.Group>
                             </Col>
