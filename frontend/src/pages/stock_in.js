@@ -1341,14 +1341,14 @@ const StockIn = () => {
                             <Col md={3} xs={12} className="mb-2">
                                 <Form.Group>
                                     <Form.Label>Invoice No</Form.Label>
-                                    <Form.Control
-                                        type="text"
-                                        name="invoiceNo"
-                                        value={billDetails.invoiceNo}
-                                        onChange={handleBillChange}
-                                        placeholder="Invoice No"
-                                        disabled={isEdit}
-                                    />
+<Form.Control
+    type="text"
+    name="invoiceNo"
+    value={billDetails.purchaseOrder?.trim() ? '.' : billDetails.invoiceNo}
+    onChange={handleBillChange}
+    placeholder="Invoice No"
+    disabled={isEdit || !!billDetails.purchaseOrder?.trim()}
+/>
                                 </Form.Group>
                             </Col>
                             <Col md={3} xs={12} className="mb-2">
